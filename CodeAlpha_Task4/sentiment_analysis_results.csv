@@ -1,0 +1,16 @@
+Review,Sentiment,Positive_Score,Negative_Score,Neutral_Score,Compound_Score,Emotion
+This product is amazing and works perfectly!,Positive,0.624,0.0,0.376,0.8516,Happy
+I love this product. Excellent quality.,Positive,0.664,0.0,0.336,0.836,Happy
+Very happy with my purchase.,Positive,0.5,0.0,0.5,0.6115,Happy
+The product is good and worth the money.,Positive,0.444,0.0,0.556,0.5859,Satisfied
+Amazing experience. Highly recommended!,Positive,0.756,0.0,0.244,0.7339,Happy
+"The product is okay, nothing special.",Negative,0.233,0.277,0.49,-0.092,Neutral
+It is an average product.,Neutral,0.0,0.0,1.0,0.0,Neutral
+Delivery was normal and packaging was fine.,Positive,0.231,0.0,0.769,0.2023,Neutral
+The product is neither good nor bad.,Negative,0.0,0.488,0.512,-0.5824,Neutral
+I am disappointed with this product.,Negative,0.0,0.383,0.617,-0.4767,Angry
+Very poor quality. Waste of money.,Negative,0.0,0.617,0.383,-0.7548,Angry
+The product is terrible and useless.,Negative,0.0,0.596,0.404,-0.7096,Angry
+I hate this product. Very bad experience.,Negative,0.0,0.6,0.4,-0.8173,Angry
+Not satisfied with the quality.,Negative,0.0,0.368,0.632,-0.3252,Satisfied
+Worst purchase ever!,Negative,0.0,0.687,0.313,-0.6588,Angry

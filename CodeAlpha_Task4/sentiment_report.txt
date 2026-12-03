@@ -1,0 +1,29 @@
+
+SENTIMENT ANALYSIS REPORT
+=========================
+
+Total Customer Reviews: 15
+
+Sentiment Summary:
+------------------
+Positive: 6
+Negative: 8
+Neutral: 1
+
+Emotion Summary:
+----------------
+Emotion
+Angry        5
+Happy        4
+Neutral      4
+Satisfied    2
+
+Most Common Sentiment: Negative
+Most Common Emotion: Angry
+
+Conclusion:
+-----------
+The analysis helps understand customer opinions
+and identify positive and negative feedback.
+Businesses can use these insights to improve
+product quality and customer satisfaction.
